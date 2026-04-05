@@ -8,4 +8,4 @@
 - 🔭 Check out my repos below!
 
 ## GitHub Stats
-![Stats](![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=gavinlovespython&show_icons=true&theme=tokyonight))
+![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=gavinlovespython&show_icons=true)
